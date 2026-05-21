@@ -4,95 +4,76 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>Dashboard | Andami Sports</title> 
-    <meta name="description" content="Bienvenido(a) a la inventario oficial de Andami Sports, contamos con gran variedad de productos.">
-    <meta name="keywords" content="SOCCER, TENIS, BASKETBALL, BOXEO">
+    <title>ANDAMI SPORTS</title>
+    <meta name="description" content="Bienvenido(a) al inventario oficial de Andami Sports.">
     <meta name="author" content="Rafael Bonilla">
-    <link rel="icon" href="../img/icon.png.png" type="img/png" sizes="8x8">
-    <link rel="stylesheet" href="../CSS/dashboard.css">
+    <link rel="stylesheet" href="../CSS/default.css">
     <script src="https://kit.fontawesome.com/9d1a86738f.js" crossorigin="anonymous"></script>
-    
 </head>
-
 <body>
 
-    <aside class="sidebar">
-    <div class="sidebar-logo">
-        <image src="../img/logo1.png" alt="Logo de Andami Sports" class="logo-image"> 
-        <em><h2>ANDAMI SPORTS</h2></strong></em>
-    
-</div>
-
-    <!-- Los ítems de navegación -->
-    <nav class="sidebar-nav">
-    <div class="nav-item">
-    <i class="fa-solid fa-house"></i>
-    <span>Inicio</span>
-    </div>
-    <div class="nav-item">
-    <i class="fa-solid fa-boxes-stacked"></i>
-    <span>Inventario</span>
-    </div>
-    <div class="nav-item">
-    <i class="fa-solid fa-up-down"></i>
-    <span>Movimientos</span>
-    </div>
-    <div class="nav-item">
-    <i class="fa-solid fa-user-plus"></i>
-    <span>Usuarios</span>
-    </div>
-    </nav>
-
-</aside>
-
 <header>
-<div class="icons">
-    <div class="icon-item"><i class="fa-solid fa-circle-user"></i></div>
-    <div class="icon-item"><i class="fa-solid fa-bell"></i></div>
-    <div class="icon-item"><div class="minimizar"><i class="fa-solid fa-window-minimize"></i></div></div>
-    <div class="icon-item"><i class="fa-solid fa-xmark"></i></div>
-
-</div>
+    <div class="header-left">
+        <div class="brand"><span>Andami</span><span>Sports</span></div>
+    </div>
+    <div class="header-right">
+        <i class="fa-regular fa-user"></i>
+        <i class="fa-regular fa-bell"></i>
+        <i class="fa-solid fa-minus"></i>
+        <i class="fa-solid fa-xmark"></i>
+    </div>
 </header>
 
-<main> 
+<div class="layout">
+    <aside>
+        <a class="nav-item active" href="dashboard.html"><i class="fa-solid fa-house"></i><span>Inicio</span></a>
+        <a class="nav-item" href="inventario.html"><i class="fa-solid fa-boxes-stacked"></i><span>Inventario</span></a>
+        <a class="nav-item" href="#"><i class="fa-solid fa-arrow-right-arrow-left"></i><span>Movimientos</span></a>
+        <a class="nav-item" href="#"><i class="fa-solid fa-users"></i><span>Usuarios</span></a>
+    </aside>
 
-    <div class="text"><h1>Bienvenido, Administrador</h1></div>
+    <main class="content">
+        <h2>Bienvenido, Administrador</h2>
 
-    
-    <div class="total">
-        <div class="prod"><h3>Total Productos</h3></div>
-        <div class="number"><h1>120</h1></div>
-        <div class="bars"><i class="fa-solid fa-chart-simple"></i></div>
-    </div>
-    
+        <div class="stats-row">
+            <div class="stat-card">
+                <div class="label">Total Productos</div>
+                <div class="value">120</div>
+            </div>
+            <div class="stat-card">
+                <div class="label">Ventas Hoy</div>
+                <div class="value">$850.00</div>
+            </div>
+            <div class="stat-card alert">
+                <div>
+                    <div class="label">Bajo Stock</div>
+                    <div class="value">5 Alertas</div>
+                </div>
+                <div class="ping"></div>
+            </div>
+        </div>
 
-    <div class="sales">
-        <div class="today"><h3>Ventas Hoy</h3></div>
-        <div class="dollar"><h1>$850.oo</h1></div>
-        <div class="hand-money"><i class="fa-solid fa-hand-holding-dollar"></i></div>
-    </div>
+        <div class="bottom-grid">
+            <div class="panel">
+                <div class="panel-title">Últimas Ventas</div>
+                <table>
+                    <tr><td>Cliente</td><td>$26.00</td></tr>
+                    <tr><td>Marit</td><td>$16.00</td></tr>
+                    <tr><td>Rex</td><td>$13.00</td></tr>
+                </table>
+            </div>
+            <div class="panel">
+                <div class="panel-title">Avisos de Stock</div>
+                <div class="alert-list">
+                    <div class="alert-item"><div class="dot dot-yellow"></div><span>Raquetas de Tenis</span></div>
+                    <div class="alert-item"><div class="dot dot-red"></div><span>Guantes de Boxeo</span></div>
+                </div>
+            </div>
+        </div>
+    </main>
+</div>
 
-    <div class="stockys">
-        <div class="bajo"><h3>Bajo Stock</h3></div>
-        <div class="cantidad"><p>5</p><h3>Alertas</h3></div>
-        <div class="alert"><i class="fa-solid fa-circle-exclamation"></i></div>
-    </div>
+<footer><p>© 2026 Andami Sports. Todos los derechos reservados.</p></footer>
 
-
-    <div class="last-sales">
-        <il>
-            <ul>holaaa</ul>
-            <ul>como estas</ul>
-            <ul>muy bien</ul>
-            <ul>bien y tu</ul>
-        </il>
-    </div>
-    
-
-
-    
-    
-
-</main>
 </body>
+</html>
